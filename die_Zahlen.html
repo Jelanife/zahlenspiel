@@ -1,0 +1,44 @@
+<!DOCTYPE HTML>
+<html>
+        <meta charset="utf-8">
+        <head>
+        <title> Die Zahlen</title>
+        <link rel="stylesheet" href="/css/style.css">
+    </head>
+    <body>
+        <h1>
+        </h1>
+        <canvas id="game_canvas" 
+                height="650" 
+                width="500" 
+                style="border:1px solid #000000;">
+        </canvas>
+      <h3>Game Parameters/Spielparameter</h3>
+  <div id="boundParameters">
+      <label>Lower Bound/Untergrenze:</label>
+      <input id="lowerBound" type="number" value=0 min="0" max="9999"><br><br>
+      <label>Upper Bound/OberGrenze:</label>
+      <input id="upperBound" type="number" value=20 min="1" max="9999">
+  </div>
+  <br>
+  <div id="difficultyParams">
+      <p>Difficulty</p>
+      <label>|Easy/Einfach
+      <input type="radio" id="easy" checked="checked" name="diff">
+      </label>
+      <label>|Medium/Mittel
+      <input type="radio" id="medium" name="diff">
+      </label>
+      <label>|Hard/Schwer
+      <input type="radio" id="hard" name="diff">|
+      </label><br>
+      <label>|Extreme/Extrem
+      <input type="radio" id="extreme" name="diff">
+      </label>
+      <label>|Impossible/Unmöglich
+      <input type="radio" id="impossible" name="diff">|
+      </label>
+  </div>
+      <script src="die_zahlen.js"></script>
+    </body>
+</html>
